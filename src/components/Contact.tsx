@@ -89,8 +89,8 @@ export default function Contact() {
           </div>
 
           <p className="mt-12 text-xs text-slate-500">
-            © {new Date().getFullYear()} {portfolioData.name}. Built with Next.js,
-            TypeScript & Tailwind CSS.
+            © 2026 {portfolioData.name}. Built with Next.js, TypeScript &amp;
+            Tailwind CSS.
           </p>
         </div>
       </footer>
